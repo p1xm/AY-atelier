@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0b">
+  <title>أتيليه AY — فساتين الزفاف والسهرة</title>
+  <meta name="description" content="أتيليه فساتين زفاف وسهرة بتصاميم تُنفَّذ يدويًا.">
+  <link rel="icon" id="favicon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+  <div id="intro" role="dialog" aria-label="المقدمة">
+    <canvas aria-hidden="true"></canvas>
+    <p class="intro-tag"></p>
+    <button type="button" class="skip">تخطي المقدمة</button>
+  </div>
+  <header id="header"></header>
+  <main id="app" tabindex="-1"></main>
+  <footer id="footer"></footer>
+  <div id="float"></div>
+  <noscript><p style="padding:40px">يحتاج هذا الموقع إلى تفعيل JavaScript.</p></noscript>
+  <script>
+    // حماية: لا تبقى الشاشة سوداء إذا تعذر تحميل الملفات
+    window.introGuard = setTimeout(function () {
+      var i = document.getElementById("intro"); if (i) i.remove();
+      document.body.classList.remove("locked");
+    }, 9000);
+  </script>
+  <script type="module" src="js/site.js"></script>
+</body>
+</html>
