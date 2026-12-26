@@ -143,3 +143,12 @@ footer{text-align:center;padding:70px 16px 110px;border-top:1px solid var(--line
   *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+.head-tools{display:flex;align-items:center;gap:8px;z-index:2}
+.install{min-height:40px;padding:0 16px;border:1px solid var(--gold);border-radius:40px;font-size:.82rem;white-space:nowrap}
+.install:hover{background:var(--gold);color:var(--bg)}
+.install[hidden]{display:none}
+.install-help{margin:auto;width:min(92vw,420px);padding:28px 24px;background:var(--panel);color:var(--text);border:1px solid var(--gold);text-align:center}
+.install-help p{margin:10px 0 22px;color:var(--silver)}
+.install-help::backdrop{background:#000c}
+@media(max-width:400px){.logo span{display:none}}
