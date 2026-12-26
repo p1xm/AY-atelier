@@ -1,6 +1,5 @@
 import * as store from "./store.js";
 import { h, safeUrl, applyTheme } from "./ui.js";
-import { installButton } from "./install.js";
 
 const app = document.getElementById("app");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -175,7 +174,7 @@ async function chrome() {
   toggle(false);
   document.getElementById("header").replaceChildren(
     h("a", { class: "logo", href: "#/" }, S.logo ? pic(S.logo, S.name, { "data-small": "1" }) : h("b", { dir: "ltr" }, "AY"), h("span", {}, S.name)),
-    nav, h("div", { class: "head-tools" }, installButton(S.texts), burger));
+    nav, burger);
   document.getElementById("footer").replaceChildren(
     h("p", { class: "monogram", dir: "ltr" }, "AY"), h("p", {}, t("footer")), h("p", {}, `© ${new Date().getFullYear()} ${S.name}`),
     h("button", { type: "button", class: "link", onclick: () => { sessionStorage.removeItem("ay-intro"); location.hash = ""; location.reload(); } }, t("replay")));

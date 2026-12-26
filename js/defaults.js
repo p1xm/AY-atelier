@@ -58,11 +58,7 @@ export const DEFAULT_SETTINGS = {
     back: "رجوع",
     footer: "كل فستان قصة، ونحن نحب أن نرويها.",
     replay: "إعادة المقدمة",
-    pageTitle: "فساتين الزفاف والسهرة",
-    install: "تنزيل التطبيق",
-    installIos: "افتحي الموقع في Safari، واضغطي زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».",
-    installOther: "افتحي قائمة المتصفح (⋮) واختاري «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». استخدمي Chrome أو Edge.",
-    close: "إغلاق"
+    pageTitle: "فساتين الزفاف والسهرة"
   }
 };
 
@@ -72,8 +68,7 @@ export const TEXT_LABELS = {
   viewDress: "زر التفاصيل", viewAll: "زر المجموعة كاملة", inquire: "زر الاستفسار", waMessage: "رسالة واتساب عن فستان",
   waBooking: "رسالة واتساب للحجز", whatsapp: "زر واتساب", call: "زر الاتصال", address: "عنوان خانة العنوان",
   hours: "عنوان خانة المواعيد", map: "زر الخريطة", empty: "رسالة المجموعة الفارغة", related: "عنوان فساتين مشابهة",
-  back: "زر الرجوع", footer: "جملة أسفل الموقع", replay: "زر إعادة المقدمة", pageTitle: "وصف عنوان المتصفح",
-  install: "زر تنزيل التطبيق", installIos: "خطوات التثبيت على آيفون", installOther: "خطوات التثبيت على الأجهزة الأخرى", close: "زر الإغلاق"
+  back: "زر الرجوع", footer: "جملة أسفل الموقع", replay: "زر إعادة المقدمة", pageTitle: "وصف عنوان المتصفح"
 };
 
 export const DEFAULT_COLLECTIONS = [
